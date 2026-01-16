@@ -1,3 +1,8 @@
+# Preliminaries
+
+* Qualcomm Snapdragon 800 MSM8974 is compatible with ARMv7 ISA.
+* ARMv7 is 32-bit architecture (aarch32).
+
 # Load default kernel config
 
 ```bash
