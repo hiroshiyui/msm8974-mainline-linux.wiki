@@ -12,7 +12,7 @@ make ARCH=arm CROSS_COMPILE=arm-linux-gnueabi- defconfig
 # Build kernel
 
 ```bash
-make -j8 ARCH=arm CROSS_COMPILE=arm-linux-gnueabi-
+make -j8 ARCH=arm CROSS_COMPILE=arm-linux-gnueabi- zImage dtbs modules
 ```
 
 # References
