@@ -12,7 +12,7 @@ make ARCH=arm CROSS_COMPILE=arm-linux-gnueabi- defconfig
 # Build kernel
 
 ```bash
-make ARCH=arm CROSS_COMPILE=arm-linux-gnueabi-
+make -j8 ARCH=arm CROSS_COMPILE=arm-linux-gnueabi-
 ```
 
 # References
