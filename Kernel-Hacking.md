@@ -14,9 +14,9 @@ cp -nf config-postmarketos-qcom-msm8974.armv7 .config
 
 These configurations should be enabled for enablement of serial console:
 
-    * `CONFIG_DEBUG_LL=y`
-    * `CONFIG_DEBUG_QCOM_UARTDM=y`
-    * `CONFIG_EARLY_PRINTK=y`
+* `CONFIG_DEBUG_LL=y`
+* `CONFIG_DEBUG_QCOM_UARTDM=y`
+* `CONFIG_EARLY_PRINTK=y`
 
 # Build kernel
 
