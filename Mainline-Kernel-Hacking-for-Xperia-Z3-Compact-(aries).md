@@ -8,7 +8,7 @@
 ## lk2nd
 
 * PBL <- S1BOOT (Stage 1 Bootloader)
-* SBL <- LK (Qualcomm Little Kernel, Stage 2 Bootloader) (aka _lk1st_)
+* SBL <- LK (Qualcomm Little Kernel, Stage 2 Bootloader, originally designed for loading Android boot image) (aka _lk1st_)
 * lk2nd <- Fake boot image for LK, as a _seondary-of-seondary_ bootloader, resides at the very first area of boot partition
 
 # Load working kernel config
