@@ -1,5 +1,7 @@
 # Preliminaries
 
+## MSM8974
+
 * [Qualcomm Snapdragon 800](https://www.qualcomm.com/smartphones/products/8-series/snapdragon-processors-800) MSM8974 is compatible with ARMv7 ISA.
 * ARMv7 is 32-bit architecture (aarch32).
 
