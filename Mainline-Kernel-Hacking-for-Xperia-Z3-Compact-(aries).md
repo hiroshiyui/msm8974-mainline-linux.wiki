@@ -3,6 +3,12 @@
 * [Qualcomm Snapdragon 800](https://www.qualcomm.com/smartphones/products/8-series/snapdragon-processors-800) MSM8974 is compatible with ARMv7 ISA.
 * ARMv7 is 32-bit architecture (aarch32).
 
+## lk2nd
+
+* PBL <- S1BOOT (Stage 1 Bootloader)
+* SBL <- LK (Qualcomm Little Kernel, Stage 2 Bootloader) (aka _lk1st_)
+* lk2nd <- Fake boot image for LK, as a _seondary-of-seondary_ bootloader
+
 # Load working kernel config
 
 ```bash
