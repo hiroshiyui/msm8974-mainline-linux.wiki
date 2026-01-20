@@ -47,7 +47,7 @@ fastboot boot zImage-dtb --cmdline "console=ttyMSM0,115200n8 earlyprintk clk_ign
 Connect [serial console](https://developer.sony.com/open-source/aosp-on-xperia-open-devices/guides/access-uart-ports) for watching booting messages:
 
 ```bash
-minicom -D /dev/ttyUSB0 -b 115200
+minicom -D /dev/ttyUSB0 -b 115200 -C minicom.cap.$(date +%s).txt
 ```
 
 ```
